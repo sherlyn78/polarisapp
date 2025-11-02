@@ -5,7 +5,6 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 
 // IMPORTS DE MAPBOX
@@ -20,10 +19,9 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             MapboxMap(
-                Modifier.fillMaxSize(), // Usa Modifier.fillMaxSize() para que ocupe toda la pantalla
+                Modifier.fillMaxSize(), // Usa Modifier.fillMaxSize() para que  toda la
                 mapViewportState = rememberMapViewportState {
                     setCameraOptions {
-                        // coordenadas
                         zoom(2.0)
                         center(Point.fromLngLat(-98.0, 39.5))
                         pitch(0.0)
